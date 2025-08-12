@@ -4,6 +4,8 @@ export default function Page() {
       {/* 좌측 프로필 이미지 */}
       <div className="flex flex-col w-1/4 ">
         <div>프로필 이미지</div>
+        <div>이름</div>
+        <div>소개</div>
       </div>
       {/* 우측 소개 텍스트 */}
       <div className="flex flex-col w-3/4">
